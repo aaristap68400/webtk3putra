@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #1f509a, #81bfda, #b1f0f7);
+}
+
+/* Navbar */
+
+.navbar {
+  background: linear-gradient(to right, #1f509a, #81bfda, #b1f0f7);
+  width: 100%;
+  height: 70px;
+  padding: 20px 100px;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  color: blue;
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 3px solid #fada7a;
+}
+
+.navbar .brand {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.navbar img {
+  width: 5%;
+  margin-right: 5px;
+}
+
+.navbar h3 {
+  color: #f5f0cd;
+}
+
+.box-link {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+.box-link li {
+  margin-right: 20px;
+}
+
+.box-link li a {
+  text-decoration: none;
+  color: #659287;
+  transition: 0.3s;
+  padding: 2px 10px;
+}
+
+.box-link li a:hover {
+  border-radius: 5px;
+  background-color: white;
+  color: #0393d1;
+}
+/* === */
+
+.w-title {
+  padding-top: 70px;
+}
+.new-title {
+  padding: 100px 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 70px;
+  color: white;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-shadow: 2px 2px 2px black;
+}
+
+.title-sejarah {
+  text-align: justify;
+  font-weight: bold;
+  font-size: 35px;
+  color: yellow;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: 0.3s;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding: 2px 10px;
+}
+
+.sejarah {
+  color: black;
+  font-size: 19px;
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: justify;
+  padding: 30px 50px;
+  border: 2px dashed #fada7a;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 20px 10px;
+}
+
+.title-kurikulum {
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: center;
+  padding: 30px 50px;
+  color: yellow;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 25px;
+}
+
+.legalitas {
+  margin-top: 10px;
+  margin-bottom: 20 px;
+}
+.p-kurikulum {
+  font-size: 19px;
+  font-weight: bold;
+  text-align: justify;
+  color: black;
+  padding: 30px 20px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+/* struktur */
+.wrapper-str {
+  background: linear-gradient(to right, #1f509a, #81bfda, #b1f0f7);
+}
+
+.box-str {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.str {
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  color: yellow;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 25px;
+}
+
+.intr {
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: justify;
+  color: yellow;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 25px;
+}
+
+.intrakulikuler ul li {
+  font-size: 20px;
+  margin: 10px 10px;
+}
+
+.eks {
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: justify;
+  color: yellow;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 25px;
+}
+
+.Ekstrakulikuler ul li {
+  font-size: 20px;
+  margin: 10px 10px;
+}
+
+.kok {
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: justify;
+  color: yellow;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 25px;
+}
+
+.Kokurikuler {
+  font-size: 20px;
+  margin: 10px 10px;
+}
+
+.fas {
+  text-decoration: dotted;
+  letter-spacing: 1px;
+  font-weight: bold;
+  text-align: justify;
+
+  color: yellow;
+  text-shadow: 2px 2px 2px blue;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 25px;
+}
+
+.legalitas {
+  text-align: center;
+}
+
+.gbr-struktur {
+  display: block;
+  margin: 20px auto;
+}
+
+.fas {
+  text-align: center;
+  margin: 30px 50px;
+}
+
+.box-img {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.box-img img {
+  width: 230px;
+  height: 200px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border: 1px solid yellow;
+}
+
+/* gambar hiasan */
+.gbr-jerapah {
+  display: inline-block;
+  position: absolute;
+  top: 75%;
+  right: 0%;
+  z-index: -1;
+  width: 25%;
+}
+
+/* footer */
+.footer {
+  background-color: #f5f0cd;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  border-top: 3px solid #fada7a;
+}
+
+.footer .alamat {
+  width: 50%;
+  color: #8ea3a6;
+}
+
+.footer a {
+  display: inline-block;
+  width: 20%;
+  box-shadow: 0 0 10px #b4b3b3;
+}
+
+.footer a img {
+  display: inline-block;
+  width: 100%;
+}
+
+/* ===== */
